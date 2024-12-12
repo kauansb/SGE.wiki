@@ -16,3 +16,7 @@
 5. Mantenabilidade
 6. Responsividade
 
+## Tecnologias
+![image](https://github.com/user-attachments/assets/e041f50b-2d01-4463-80e2-00cceba4b201)
+
+
